@@ -54,3 +54,7 @@ app: manage our DAO, vote, propose new product, contribute/work in a product, ta
 properties for upstream fmwk: social icons, z-index for modals, modal position, fonts (repo for plasmmer pjs as fmwk fork)
 
 /home/daniell/Desktop/Plasmmer/fonts/Sui Generis V2
+ 
+Footer cleanup:
+- [ ] Revisit the Aragon integration and governance presentation before restoring its footer badge/link.
+- [ ] Revisit the FrameworkJS attribution/badge and verify the current build/tooling relationship before restoring it.

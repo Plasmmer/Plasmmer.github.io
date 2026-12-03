@@ -229,3 +229,45 @@ header nav ul li p {
         background-attachment: scroll;
     }
 }
+
+ 
+/* Bright, pearlescent mint topbar, restoring the earlier #49E7D3 base. */
+.header, header {
+    background: linear-gradient(110deg, #49E7D3 0%, #73F2C5 32%, #49E7D3 62%, #9AF0B2 100%) !important;
+    background-size: 220% 100%;
+    animation: plasmmer-topbar-shimmer 12s ease-in-out infinite;
+    border-bottom: 1px solid rgba(0, 105, 76, .24);
+    box-shadow: 0 5px 20px rgba(0, 125, 100, .22);
+}
+@keyframes plasmmer-topbar-shimmer {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+.site-nav { float:right; display:flex; align-items:center; gap:10px; height:53px; margin-right:20px; }
+.site-nav a { color:#075f4b !important; font-weight:700; text-decoration:none; padding:8px 10px; border-radius:7px; }
+.site-nav a:hover { background:rgba(255,255,255,.28); }
+.mobile-menu-toggle, .mobile-menu { display:none; }
+.mobile-menu-toggle { border:1px solid rgba(0,95,75,.35); border-radius:8px; background:rgba(255,255,255,.24); color:#075f4b; font-size:25px; line-height:1; padding:5px 10px; cursor:pointer; }
+@media (max-width: 700px) {
+    .site-nav { margin-right:12px; }
+    .site-nav .desktop-nav { display:none; }
+    .mobile-menu-toggle { display:block; }
+    .mobile-menu.open {
+        display:flex;
+        flex-direction:column;
+        position:absolute;
+        top:53px;
+        right:10px;
+        min-width:155px;
+        padding:7px;
+        border:1px solid rgba(0,95,75,.2);
+        border-radius:0 0 10px 10px;
+        background:rgba(226,255,242,.96);
+        box-shadow:0 8px 20px rgba(0,65,45,.2);
+        z-index:6000;
+    }
+    .mobile-menu a { color:#075f4b !important; padding:12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .header, header { animation:none; }
+}
