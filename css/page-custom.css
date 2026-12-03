@@ -321,3 +321,86 @@ header nav ul li p {
 @media (prefers-reduced-motion: reduce) {
     .hamburger-glyph i { transition:none; }
 }
+
+
+/* Header layout repair: isolate the legacy logotype sizing from navigation. */
+header {
+    display:flex !important;
+    align-items:center !important;
+    justify-content:space-between !important;
+    position:relative !important;
+    box-sizing:border-box !important;
+    width:100% !important;
+    min-height:53px !important;
+    height:53px !important;
+    padding:0 12px !important;
+    overflow:visible !important;
+}
+header > logo {
+    display:block !important;
+    flex:0 1 225px !important;
+    width:225px !important;
+    min-width:0 !important;
+    max-width:calc(100% - 78px) !important;
+    height:53px !important;
+    box-sizing:border-box !important;
+    margin:0 !important;
+    padding:0 !important;
+    background-position:3px center !important;
+    background-size:220px auto !important;
+    background-repeat:no-repeat !important;
+    text-indent:-9999px !important;
+    overflow:hidden !important;
+}
+.site-nav {
+    float:none !important;
+    flex:0 0 auto !important;
+    display:flex !important;
+    align-items:center !important;
+    justify-content:flex-end !important;
+    height:53px !important;
+    margin:0 !important;
+    gap:10px !important;
+}
+.site-nav .sign-in-link {
+    display:inline-flex !important;
+    align-items:center !important;
+    gap:7px !important;
+    min-height:38px !important;
+    padding:3px 10px !important;
+    border:1px solid #d5d9dd !important;
+    border-radius:4px !important;
+    background:#f8f9fa !important;
+    color:#343a40 !important;
+    box-shadow:0 2px 4px rgba(0,0,0,.13) !important;
+    font-weight:600 !important;
+    text-decoration:none !important;
+    line-height:1.25 !important;
+    transform:none !important;
+}
+.site-nav .sign-in-link:hover {
+    background:#fff !important;
+    border-color:#c5cbd1 !important;
+    color:#212529 !important;
+    box-shadow:0 3px 7px rgba(0,0,0,.17) !important;
+}
+.original-sign-in-mark {
+    display:inline-block !important;
+    flex:0 0 32px !important;
+    width:32px !important;
+    height:32px !important;
+    background:url("https://web.archive.org/web/20230405192028/https://orgut.co/PF.Site/flavors/bootstrap/assets/logos/logo_default.png") no-repeat 0 0 !important;
+    background-size:168px !important;
+    vertical-align:middle !important;
+}
+@media (max-width:700px) {
+    header { padding:0 10px !important; }
+    header > logo {
+        flex-basis:225px !important;
+        max-width:calc(100% - 74px) !important;
+        background-size:min(220px, 100%) auto !important;
+    }
+    .site-nav { margin:0 !important; }
+    .site-nav .desktop-nav { display:none !important; }
+    .site-nav .mobile-menu-toggle { display:inline-flex !important; }
+}
