@@ -61,3 +61,171 @@ color: #FDFF38;
 font-weight: bold;
 font-size: 20px;
 }
+
+/* Plasmmer lesbian-green identity and pearlescent atmosphere */
+:root {
+    --plasmmer-green: #008f52;
+    --plasmmer-green-deep: #006b3c;
+    --plasmmer-green-dark: #004d2b;
+    --plasmmer-mint: #d9f5e1;
+    --plasmmer-lime: #dfff9b;
+}
+
+body {
+    position: relative;
+    isolation: isolate;
+    background: #e5f2e7 !important;
+}
+
+/* Keep the green base while adding a restrained green-mint iridescence. */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 12% 8%, rgba(190, 255, 207, .62), transparent 42%),
+        radial-gradient(ellipse at 88% 16%, rgba(139, 238, 190, .38), transparent 39%),
+        radial-gradient(ellipse at 52% 94%, rgba(222, 255, 161, .42), transparent 48%),
+        linear-gradient(135deg, #e1f0e3 0%, #eaf5e9 48%, #dcefe1 100%);
+    background-attachment: fixed;
+    mix-blend-mode: screen;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: .13;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.42'/%3E%3C/svg%3E");
+}
+
+.header, header {
+    background: var(--plasmmer-green-deep) !important;
+    border-bottom: 1px solid rgba(0, 55, 29, .28);
+    box-shadow: 0 5px 20px rgba(0, 65, 35, .2);
+}
+
+.header:hover, header:hover {
+    box-shadow: 0 7px 24px rgba(0, 65, 35, .28);
+}
+
+.h0, h0 {
+    color: var(--plasmmer-green-deep) !important;
+    font-family: 'Sui Generis V2', 'Cabin', sans-serif !important;
+    letter-spacing: .025em;
+}
+
+.h1, h1, h2.color, h3.color, h4.color, h5.color, h6.color {
+    color: var(--plasmmer-green-deep) !important;
+}
+
+a:not(.btn) {
+    color: var(--plasmmer-green) !important;
+}
+
+a:visited:not(.btn) {
+    color: var(--plasmmer-green-deep) !important;
+}
+
+::selection {
+    background: #b9edca !important;
+    color: var(--plasmmer-green-dark) !important;
+}
+
+.navmenu {
+    color: var(--plasmmer-green-deep) !important;
+}
+
+.navmenu ul > li:hover,
+.navmenu.glass ul > li:hover {
+    background: rgba(0, 143, 82, .9) !important;
+}
+
+ul.tabs {
+    border-bottom-color: var(--plasmmer-green) !important;
+}
+
+ul.tabs li a:active,
+ul.tabs li.current a {
+    color: var(--plasmmer-green-deep) !important;
+    border-bottom-color: var(--plasmmer-green) !important;
+}
+
+button.color,
+.btn-primary,
+.btn-success,
+.badge.color {
+    background: var(--plasmmer-green) !important;
+    border-color: var(--plasmmer-green) !important;
+    color: #fff !important;
+}
+
+button.color:hover,
+.btn-primary:hover,
+.btn-success:hover {
+    background: #fff !important;
+    border-color: var(--plasmmer-green) !important;
+    color: var(--plasmmer-green-deep) !important;
+}
+
+.text-primary,
+.bg-primary,
+.nav-tabs .nav-link.active,
+.nav-pills .nav-link.active,
+.list-group-item.active,
+.progress-bar {
+    color: var(--plasmmer-green-deep) !important;
+    border-color: var(--plasmmer-green) !important;
+}
+
+.bg-primary,
+.list-group-item.active,
+.progress-bar {
+    background-color: var(--plasmmer-green) !important;
+    color: #fff !important;
+}
+
+code {
+    background: #e0f4e6 !important;
+    border-color: #9bcfac !important;
+    color: var(--plasmmer-green-deep) !important;
+}
+
+ul.tiled.longcard li[style*="#602a80"] {
+    background: var(--plasmmer-green-deep) !important;
+}
+
+.footer, footer {
+    background: var(--plasmmer-green-deep) !important;
+    color: #eaffd8 !important;
+}
+
+footer a,
+copyright,
+copyright a {
+    color: #eaffd8 !important;
+}
+
+header nav ul li,
+header nav ul li p {
+    color: #f0ffe9 !important;
+}
+
+.font-credit {
+    display: block;
+    margin-top: 8px;
+    color: rgba(234, 255, 216, .78);
+    font-size: 11px;
+    text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before {
+        background-attachment: scroll;
+    }
+}
